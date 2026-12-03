@@ -1,0 +1,23 @@
+{
+  "signed": {
+    "_type": "snapshot",
+    "spec_version": "1.0.0",
+    "version": 55,
+    "expires": "2027-01-02T02:44:02.492689998Z",
+    "meta": {
+      "targets.json": {
+        "length": 1049,
+        "hashes": {
+          "sha256": "417c0f6d5539107a5ad2c0e924bb57e1d7c5629875935f1f8b988209592deb06"
+        },
+        "version": 49
+      }
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "a0f799fbe945bfbbb9b1028211119dc72338c37c7dcc6238a3d17c222fe56835",
+      "sig": "c9f243061cac8f1fb1e8ec39356702a867b51ff34137d93f6a9209650f921f55ebf844a614ab4cb8fb137e8405151d0cc8366dce877216622b9eb80a62bbdf07"
+    }
+  ]
+}
